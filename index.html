@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- PASO 1: Configuración básica -->
+    <meta charset="UTF-8">
+    <title>Mi Página Web</title>
+
+    <!-- PASO 2: Conectar CSS -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- PASO 3: Encabezado -->
+    <header>
+        <h1>ZARA</h1>
+    </header>
+
+    <!-- PASO 4: Menú de navegación -->
+    <nav>
+        <a onclick="mostrarSeccion('inicio')">Inicio</a>
+        <a onclick="mostrarSeccion('sobreMi')">Sobre mí</a>
+        <a onclick="mostrarSeccion('contacto')">Contacto</a>
+    </nav>
+
+    <!-- PASO 5: Contenido principal -->
+    <main>
+
+        <!-- SECCIÓN 1: INICIO -->
+        <section id="inicio" class="active">
+            <h2>Inicio</h2>
+            <!-- GALERÍA ORGANIZADA -->
+            <div>
+    <div>
+        <img src="imagen2.jpg" style="width:30%; border:2px solid #ffffffee; padding:5px;">
+        <img src="imagen3.jpg" style="width:30%; border:2px solid #ffffffee; padding:5px;">
+        <img src="imagen4.jpg" style="width:30%; border:2px solid #ffffffee; padding:5px;">
+    </div>
+
+    <br>
+
+    <div>
+        <img src="imagen5.jpg" style="width:30%; border:2px solid #ffffffee; padding:5px;">
+        <img src="imagen6.jpg" style="width:30%; border:2px solid #ffffffee; padding:5px;">
+        <img src="imagen7.jpg" style="width:30%; border:2px solid #ffffffee; padding:5px;">
+    </div>
+
+    <br>
+
+    <div>
+        <img src="imagen8.jpg" style="width:30%; border:2px solid #ffffffee; padding:5px;">
+        <img src="imagen9.jpg" style="width:30%; border:2px solid #ffffffee; padding:5px;">
+        <img src="imagen10.jpg" style="width:30%; border:2px solid #ffffffee; padding:5px;">
+    </div>
+
+    <br>
+
+    <div>
+        <img src="imagen11.jpg" style="width:30%; border:2px solid #ffffffee; padding:5px;">
+        <img src="imagen12.jpg" style="width:30%; border:2px solid #ffffffee; padding:5px;">
+    </div>
+    </div>
+
+            <br><br>
+
+            <!-- Enlace -->
+            <a href="https://www.google.com" target="_blank">Ir a Google</a>
+        </section>
+
+        <!-- SECCIÓN 2: SOBRE MÍ -->
+        <section id="sobreMi">
+            <h2>Sobre mí</h2>
+            <p>Gilson Rodrigo Portillo Alvizures.</p>
+
+        </section>
+
+        <!-- SECCIÓN 3: CONTACTO -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+
+            <form onsubmit="enviarFormulario(event)">
+                <label>Nombre:</label>
+                <input type="text" id="nombre" required>
+
+                <label>Correo:</label>
+                <input type="email" required>
+
+                <label>Mensaje:</label>
+                <textarea required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+
+            <p id="mensajeEnviado"></p>
+        </section>
+
+        <!-- BARRA LATERAL -->
+        <aside>
+            <h3>Información</h3>
+            <p>Curso: Introducción a Sistemas</p>
+            <br>
+            <p>Nombre:Gilson Rodrigo Portillo Alvizures</p>
+            <p>Estudiante</p>
+            <p>Universidad:Mariano Galvez</p>
+
+        </aside>
+
+    </main>
+
+    <!-- PIE -->
+    <footer>
+        <p>© 2026 Mi Página Web</p>
+    </footer>
+
+    <!-- PASO FINAL: Conectar JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
